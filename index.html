@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminary Gallery</title>
+  <meta name="description" content="A stunning responsive image gallery with lightbox, category filters, and smooth animations." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Luminary</span>
+      </div>
+      <p class="header-subtitle">A visual journey through light &amp; colour</p>
+    </div>
+  </header>
+
+  <section class="filter-section" aria-label="Category filters">
+    <div class="filter-inner">
+      <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+      <button class="filter-btn" data-filter="nature" id="filter-nature">🌿 Nature</button>
+      <button class="filter-btn" data-filter="architecture" id="filter-architecture">🏛️ Architecture</button>
+      <button class="filter-btn" data-filter="people" id="filter-people">👤 People</button>
+      <button class="filter-btn" data-filter="travel" id="filter-travel">✈️ Travel</button>
+      <button class="filter-btn" data-filter="abstract" id="filter-abstract">🎨 Abstract</button>
+    </div>
+  </section>
+
+  <main class="gallery-container" id="gallery" role="main" aria-label="Image gallery">
+
+    <figure class="gallery-item" data-category="nature" data-index="0"
+            data-src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=85"
+            data-title="Alpine Serenity" data-desc="Snow-capped peaks reflect in a pristine mountain lake.">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=75" alt="Alpine Serenity" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Alpine Serenity</span>
+        <span class="caption-cat">Nature</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Alpine Serenity">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="architecture" data-index="1"
+            data-src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=85"
+            data-title="Concrete Dreams" data-desc="Bold geometric lines define modern urban architecture.">
+      <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=75" alt="Concrete Dreams" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Concrete Dreams</span>
+        <span class="caption-cat">Architecture</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Concrete Dreams">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="people" data-index="2"
+            data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1200&q=85"
+            data-title="Golden Hour Portrait" data-desc="Warm light catches every detail of a timeless expression.">
+      <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=75" alt="Golden Hour Portrait" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Golden Hour Portrait</span>
+        <span class="caption-cat">People</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Golden Hour Portrait">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="travel" data-index="3"
+            data-src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&q=85"
+            data-title="Coastal Horizon" data-desc="Where turquoise sea meets endless sky on a quiet morning.">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=75" alt="Coastal Horizon" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Coastal Horizon</span>
+        <span class="caption-cat">Travel</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Coastal Horizon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="abstract" data-index="4"
+            data-src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=1200&q=85"
+            data-title="Chromatic Flow" data-desc="Swirling pigments create an otherworldly chromatic landscape.">
+      <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=600&q=75" alt="Chromatic Flow" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Chromatic Flow</span>
+        <span class="caption-cat">Abstract</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Chromatic Flow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature" data-index="5"
+            data-src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=85"
+            data-title="Forest Cathedral" data-desc="Ancient redwoods rise like pillars in a natural cathedral.">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=75" alt="Forest Cathedral" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Forest Cathedral</span>
+        <span class="caption-cat">Nature</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Forest Cathedral">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="architecture" data-index="6"
+            data-src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=1200&q=85"
+            data-title="Neon Corridor" data-desc="Glowing signage transforms a damp alley into electric art.">
+      <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=600&q=75" alt="Neon Corridor" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Neon Corridor</span>
+        <span class="caption-cat">Architecture</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Neon Corridor">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="travel" data-index="7"
+            data-src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&q=85"
+            data-title="Desert Dusk" data-desc="Vast sand dunes painted amber under a fading desert sun.">
+      <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&q=75" alt="Desert Dusk" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Desert Dusk</span>
+        <span class="caption-cat">Travel</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Desert Dusk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="people" data-index="8"
+            data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=85"
+            data-title="The Thinker" data-desc="A candid moment of quiet contemplation in soft studio light.">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=75" alt="The Thinker" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">The Thinker</span>
+        <span class="caption-cat">People</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View The Thinker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="abstract" data-index="9"
+            data-src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1200&q=85"
+            data-title="Spectrum Burst" data-desc="Radiant light refracts into a cascade of pure spectral colour.">
+      <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=600&q=75" alt="Spectrum Burst" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Spectrum Burst</span>
+        <span class="caption-cat">Abstract</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Spectrum Burst">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature" data-index="10"
+            data-src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=85"
+            data-title="Mirror Lake" data-desc="A glassy lake mirrors the surrounding autumn treeline perfectly.">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=75" alt="Mirror Lake" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Mirror Lake</span>
+        <span class="caption-cat">Nature</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Mirror Lake">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" data-category="travel" data-index="11"
+            data-src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=1200&q=85"
+            data-title="Tuscan Farmhouse" data-desc="Rolling hills cradle a sun-bleached Italian farmhouse at twilight.">
+      <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600&q=75" alt="Tuscan Farmhouse" loading="lazy" />
+      <figcaption class="item-caption">
+        <span class="caption-title">Tuscan Farmhouse</span>
+        <span class="caption-cat">Travel</span>
+      </figcaption>
+      <div class="item-overlay">
+        <button class="zoom-btn" aria-label="View Tuscan Farmhouse">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </figure>
+
+  </main>
+
+  <div class="empty-state" id="emptyState" aria-live="polite">
+    <span class="empty-icon">🖼️</span>
+    <p>No images in this category yet.</p>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+
+    <button class="lb-close" id="lbClose" aria-label="Close lightbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+
+    <div class="lb-filter-bar" id="lbFilterBar">
+      <button class="lb-filter-btn active" data-lbfilter="none" id="lbf-none">Original</button>
+      <button class="lb-filter-btn" data-lbfilter="grayscale" id="lbf-grayscale">B&amp;W</button>
+      <button class="lb-filter-btn" data-lbfilter="sepia" id="lbf-sepia">Sepia</button>
+      <button class="lb-filter-btn" data-lbfilter="saturate" id="lbf-saturate">Vivid</button>
+      <button class="lb-filter-btn" data-lbfilter="invert" id="lbf-invert">Invert</button>
+      <button class="lb-filter-btn" data-lbfilter="contrast" id="lbf-contrast">Hi-Contrast</button>
+    </div>
+
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+
+    <div class="lb-content">
+      <div class="lb-img-wrapper">
+        <img class="lb-image" id="lbImage" src="" alt="" />
+      </div>
+      <div class="lb-info">
+        <h2 class="lb-title" id="lbTitle"></h2>
+        <p class="lb-desc" id="lbDesc"></p>
+        <span class="lb-counter" id="lbCounter"></span>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <footer class="site-footer">
+    <p>Luminary Gallery &mdash; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
